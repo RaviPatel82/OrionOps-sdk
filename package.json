@@ -1,0 +1,58 @@
+{
+  "name": "orionops",
+  "version": "2.0.0",
+  "description": "Lightweight monitoring middleware/adapters for Express, Fastify, and raw Node http servers — reports request latency, status codes, and traffic to your OrionOps dashboard.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "adapters/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/index.test.js && node test/adapters.test.js"
+  },
+  "keywords": [
+    "monitoring",
+    "express",
+    "fastify",
+    "middleware",
+    "api",
+    "observability",
+    "telemetry",
+    "logging",
+    "orionops"
+  ],
+  "author": "Ravi Patel",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RaviPatel82/OrionOps-sdk.git"
+  },
+  "homepage": "https://github.com/RaviPatel82/OrionOps-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/RaviPatel82/OrionOps-sdk/issues"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "axios": "^1.7.0"
+  },
+  "peerDependencies": {
+    "express": ">=4.0.0",
+    "fastify": ">=4.0.0",
+    "fastify-plugin": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "express": {
+      "optional": true
+    },
+    "fastify": {
+      "optional": true
+    },
+    "fastify-plugin": {
+      "optional": true
+    }
+  }
+}
